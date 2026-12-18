@@ -74,4 +74,5 @@ The application turns raw daily cash, UPI, and card transactions into clear fina
 - **Live on Google Play**: Available for Android on the [Google Play Store](https://play.google.com/store/apps/details?id=com.outlexa.app).
 - **Verified Parsing & Core Logic**: Backed by 49 automated unit tests across bank SMS parsing, UPI receipt OCR, JSON backup validation, and notification threshold evaluation.
 - **100% On-Device Privacy**: Runs voice transcription, receipt OCR, SMS parsing, and behavioral analytics locally with zero required backend or user tracking.
+- **Privacy Policy**: [View the Outlexa privacy policy](https://yogeshtandan.in/legal/outlexa/privacy-policy/).
 - **Cross-Platform Expo Architecture**: Built with strict TypeScript, adaptive dark/light theming, modular settings modals, and EAS Android build pipelines (v1.3.0).

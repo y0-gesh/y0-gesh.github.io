@@ -79,5 +79,6 @@ Built around a local-only execution model, the extension handles concurrent webs
 
 - **Open Source Codebase**: Publicly available on GitHub at [github.com/y0-gesh/Wimble-Smart-Bookmark-Manager](https://github.com/y0-gesh/Wimble-Smart-Bookmark-Manager).
 - **100% Local & Privacy-Preserving**: Zero external servers, accounts, or analytics—all scanning, classification, and backup storage execute strictly within the user's browser.
+- **Privacy Policy**: [View the Wimble privacy policy](https://yogeshtandan.in/Wimble-Smart-Bookmark-Manager/).
 - **Verified Core Reliability**: Tested with Vitest and `jsdom` across categorization rules, exact bookmark tree backup/revert restoration, and Netscape HTML / JSON import-export roundtrips (8/8 unit tests passing across 3 test suites).
 - **Production Extension Bundle**: Compiled via TypeScript and Vite into a lightweight Manifest V3 package (`dist/`) with dedicated popup, full-page manager, and service worker entry points.
