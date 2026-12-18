@@ -3,7 +3,7 @@ title: "Interactive Flow & Visualization System"
 description: "Node-based UI system built with React Flow, customized node rendering, animations, grouping, and Attio-inspired motion behavior."
 date: "2025-08-10"
 tags: ["React", "TypeScript", "React Flow", "Two.js", "Zustand", "Motion"]
-coverImage: "/images/projects/think-canvas.jpg"
+coverImage: "/images/think-canvas.png"
 featured: true
 githubUrl: "https://github.com/y0-gesh/think-canvas"
 liveUrl: ""

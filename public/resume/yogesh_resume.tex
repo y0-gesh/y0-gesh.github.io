@@ -1,0 +1,170 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[margin=0.7in]{geometry}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{xcolor}
+
+\setlength{\parindent}{0pt}
+
+\titleformat{\section}
+  {\large\bfseries}
+  {}
+  {0em}
+  {}[\titlerule]
+\begin{document}
+\begin{center}
+    {\LARGE \textbf{Yogesh Tandan}} \\
+    India \\
+    \href{mailto:yogeshtandan25@gmail.com}{yogeshtandan25@gmail.com} \,|\, 8349303948 \,|\, 
+    \href{https://linkedin.com/in/yogesh-tandan}{https://www.linkedin.com/in/yogesh-tandan/}
+\end{center}
+
+\vspace{0.05cm}
+
+\section*{Professional Summary}
+Software Engineer with experience building production-grade frontend systems, integrating backend APIs, and working closely with cloud infrastructure and CI/CD pipelines. Strong focus on scalable UI architecture, multi-tenant SaaS workflows, and infrastructure-aware frontend development. Proven ability to deep-dive unfamiliar codebases, reverse-engineer APIs, and deliver end-to-end features with minimal supervision across frontend, backend integration, and deployment workflows.
+
+\section*{Core Skills}
+
+\textbf{Cloud \& DevOps}
+\begin{itemize}[leftmargin=*, noitemsep]
+    \item AWS: EC2, ECS, Fargate, ECR, S3, API Gateway, WAF, Cognito, DynamoDB
+    \item Terraform for infrastructure provisioning and environment management
+    \item GitHub Actions for CI/CD, automated testing, builds, and deployments
+    \item Docker and containerized application deployments
+    \item OIDC-based GitHub-to-AWS authentication
+    \item Environment-based deployment workflows and cloud configuration
+\end{itemize}
+
+\textbf{Backend \& Systems}
+\begin{itemize}[leftmargin=*, noitemsep]
+    \item Python, FastAPI, REST APIs
+    \item PostgreSQL, DynamoDB
+    \item Authentication, authorization, and MFA
+    \item API integration and service-to-service workflows
+\end{itemize}
+
+\textbf{Frontend}
+\begin{itemize}[leftmargin=*, noitemsep]
+    \item React, Next.js, TypeScript, JavaScript
+    \item React Native, Expo, Chrome Extensions (Manifest V3)
+    \item Tailwind CSS, component-driven architecture
+    \item React Flow, Two.js, Recharts
+\end{itemize}
+
+\textbf{Engineering Practices}
+\begin{itemize}[leftmargin=*, noitemsep]
+    \item Production debugging and troubleshooting
+    \item Infrastructure-aware application development
+    \item Codebase analysis and refactoring
+    \item CI/CD and deployment workflow development
+    \item Documentation-driven development
+\end{itemize}
+
+\textbf{Engineering Practices}
+\begin{itemize}[leftmargin=*, noitemsep]
+    \item Codebase deep-dives and refactoring
+    \item Figma-to-production implementation
+    \item Debugging production issues and deployment troubleshooting
+    \item Reading and extending CI/CD and infrastructure code
+    \item Documentation-driven development
+\end{itemize}
+
+\section*{Professional Experience}
+
+\textbf{Software Engineer} \\ 
+\textit{eigenstudio} \hfill November 2025 -- Present
+\begin{itemize}[leftmargin=*, noitemsep]
+    \item Contributed to \textbf{Manan Wellness} (\href{https://mananwellness.com}{mananwellness.com}), a production healthcare and mental wellness platform, working across the patient-facing mobile app (React Native / Expo), the web application (Next.js), and backend API integration.
+    \item Built and maintained Next.js-based frontend modules for multi-tenant SaaS workflows, including incident management and user-facing dashboards.
+    \item Implemented authentication flows -- including OTP, Google Sign-In, and Cognito-based MFA -- aligned precisely with Figma designs, ensuring UX consistency and security requirements.
+    \item Integrated REST APIs for appointment booking, EHR, prescriptions, and payments by reverse-engineering backend services from source code, schemas, and Postman collections.
+    \item Designed reusable UI components and integrated complex data visualizations using Two.js and Recharts for domain-specific analytics and diagrams.
+    \item Debugged and resolved runtime frontend issues caused by state mismanagement and improper component contracts.
+    \item Studied and extended GitHub Actions CI/CD pipelines, including Docker image builds and Terraform-based AWS deployments (ECS/Fargate/ALB) authenticated via GitHub-to-AWS OIDC, eliminating static credentials.
+    \item Supported deployment troubleshooting across AWS and Cloudflare (DNS/SSL), including adapting the hosting architecture when an AWS account-level restriction blocked a planned CloudFront setup.
+    \item Collaborated closely with backend and DevOps teams to align frontend requirements with infrastructure constraints.
+\end{itemize}
+
+\textbf{Junior Software Developer} \\
+\textit{Avkalan Labs, Raipur} \hfill April 2025 -- November 2025
+\begin{itemize}[leftmargin=*, noitemsep]
+    \item Developed and maintained frontend applications using Next.js, React, React Native, and Electron.js for computational engineering products.
+    \item Improved performance, usability, and responsiveness of complex engineering-focused applications.
+    \item Collaborated with cross-functional teams to deliver scalable and user-focused features.
+\end{itemize}
+
+\textbf{Frontend Developer Intern} \\
+\textit{Avkalan Labs, Roorkee} \hfill November 2023 -- April 2025
+\begin{itemize}[leftmargin=*, noitemsep]
+    \item Optimized Electron.js-based 3D rendering software, achieving approximately 60\% performance improvement.
+    \item Designed and implemented user-friendly interfaces for technically complex software.
+    \item Worked with senior engineers to debug complex issues and deliver production milestones.
+\end{itemize}
+
+\section*{Key Projects}
+
+\textbf{Manan Wellness -- Production Healthcare Platform} \hfill \textit{eigenstudio} \\
+\href{https://mananwellness.com}{mananwellness.com} \,|\, \href{https://app.mananwellness.com}{app.mananwellness.com}
+\begin{itemize}[leftmargin=*, noitemsep]
+    \item Healthcare and mental wellness platform connecting patients with doctors and pharmacies, supporting appointment booking, EHR, prescriptions, payments, notifications, and online consultations.
+    \item Worked across the React Native/Expo mobile app and Next.js web app, integrating FastAPI backend services for appointments, authentication, and payments (Razorpay).
+    \item Implemented OTP, Google, and Cognito-based MFA authentication flows, including guardian/minor account verification.
+    \item Gained hands-on exposure to the platform's cloud infrastructure: AWS (EC2, ECS, ECR, ALB, S3, IAM), Terraform-provisioned environments, Dockerized deployments, GitHub Actions CI/CD with OIDC authentication, and Cloudflare DNS/SSL.
+\end{itemize}
+
+\textbf{Multi-Tenant SaaS Frontend Platform}
+\begin{itemize}[leftmargin=*, noitemsep]
+    \item Designed scalable frontend architecture supporting tenant isolation.
+    \item Integrated Cognito-based authentication and MFA flows.
+    \item Implemented incident lifecycle screens including listing, creation, and filtering.
+\end{itemize}
+
+\textbf{CI/CD and Infrastructure Automation}
+\begin{itemize}[leftmargin=*, noitemsep]
+    \item Implemented GitHub Actions workflows for automated testing and deployment.
+    \item Used Terraform to provision AWS infrastructure, including VPCs, ECS services, API Gateway, WAF, and DynamoDB.
+    \item Applied OIDC-based authentication between GitHub and AWS.
+\end{itemize}
+
+\textbf{Interactive Flow and Visualization System}
+\begin{itemize}[leftmargin=*, noitemsep]
+    \item Built node-based UIs using React Flow.
+    \item Customized node rendering, animations, grouping, and layouts.
+    \item Implemented Attio-inspired UI interactions and motion behavior.
+\end{itemize}
+
+\section*{Personal Projects}
+
+\textbf{Outlexa -- Privacy-First Expense Tracker (Android)} \hfill December 2026 \\
+\href{https://play.google.com/store/apps/details?id=com.outlexa.app}{Google Play Store}
+\begin{itemize}[leftmargin=*, noitemsep]
+    \item Designed, built, and published a local-first expense tracking app with React Native, Expo, and TypeScript; all financial data stays on the device, with no backend or user tracking.
+    \item Reduced expense logging to under 5 seconds through a natural-language parser (e.g. ``chai 30'', ``Rent 12k''), offline on-device voice input using Whisper (\texttt{whisper.rn}), and UPI payment screenshot OCR via ML Kit and Android share intents.
+    \item Built an on-device bank SMS parser for major Indian banks with deduplication and OTP/promotional filtering, plus a priority-based notification engine for budget thresholds, bill reminders, and spending spikes.
+    \item Covered SMS parsing, receipt OCR, backup validation, and notification logic with 49 unit tests; shipped Android releases through EAS Build.
+\end{itemize}
+
+\textbf{Wimble -- Smart Bookmark Manager (Chrome Extension)} \hfill November 2026 \\
+\href{https://chromewebstore.google.com/detail/hfgolfdbiffdmnohlfcdfdfpdejfkmpm}{Chrome Web Store} \,|\, \href{https://github.com/y0-gesh/Wimble-Smart-Bookmark-Manager}{GitHub}
+\begin{itemize}[leftmargin=*, noitemsep]
+    \item Built and published a Manifest V3 Chrome extension (React, TypeScript, Tailwind CSS, Vite) that scans bookmarked pages and organizes them into categorized folders, running entirely in the browser.
+    \item Implemented a concurrent page-metadata scanner (parallel workers, request timeouts, 7-day cache) and a hybrid categorizer combining domain rules with weighted keyword scoring across 12 categories.
+    \item Added automatic bookmark-tree snapshots with one-click revert before every bulk change, duplicate and broken-link detection, and Netscape HTML/JSON import-export; tested with Vitest.
+\end{itemize}
+
+\section*{Education}
+\textbf{Bachelor of Technology in Electronics and Telecommunication Engineering} \\
+Government Engineering College, Raipur \hfill 2021 -- 2025
+
+\section*{Leadership}
+\textbf{Chief Technical Executive} \\
+\textit{Code For Community, Government Engineering College Raipur} \hfill April 2022 -- June 2025
+\begin{itemize}[leftmargin=*, noitemsep]
+    \item Led design and development of the community website with a focus on usability and branding.
+    \item Coordinated with developers and designers to execute technical initiatives and events.
+    \item Organized workshops, coding challenges, and technical sessions.
+\end{itemize}
+
+\end{document}
