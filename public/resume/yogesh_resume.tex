@@ -48,6 +48,7 @@ Software Engineer with experience building production-grade frontend systems, in
 \textbf{Frontend}
 \begin{itemize}[leftmargin=*, noitemsep]
     \item React, Next.js, TypeScript, JavaScript
+    \item React Native, Expo, Chrome Extensions (Manifest V3)
     \item Tailwind CSS, component-driven architecture
     \item React Flow, Two.js, Recharts
 \end{itemize}
@@ -132,6 +133,25 @@ Software Engineer with experience building production-grade frontend systems, in
     \item Built node-based UIs using React Flow.
     \item Customized node rendering, animations, grouping, and layouts.
     \item Implemented Attio-inspired UI interactions and motion behavior.
+\end{itemize}
+
+\section*{Personal Projects}
+
+\textbf{Outlexa -- Privacy-First Expense Tracker (Android)} \hfill December 2026 \\
+\href{https://play.google.com/store/apps/details?id=com.outlexa.app}{Google Play Store}
+\begin{itemize}[leftmargin=*, noitemsep]
+    \item Designed, built, and published a local-first expense tracking app with React Native, Expo, and TypeScript; all financial data stays on the device, with no backend or user tracking.
+    \item Reduced expense logging to under 5 seconds through a natural-language parser (e.g. ``chai 30'', ``Rent 12k''), offline on-device voice input using Whisper (\texttt{whisper.rn}), and UPI payment screenshot OCR via ML Kit and Android share intents.
+    \item Built an on-device bank SMS parser for major Indian banks with deduplication and OTP/promotional filtering, plus a priority-based notification engine for budget thresholds, bill reminders, and spending spikes.
+    \item Covered SMS parsing, receipt OCR, backup validation, and notification logic with 49 unit tests; shipped Android releases through EAS Build.
+\end{itemize}
+
+\textbf{Wimble -- Smart Bookmark Manager (Chrome Extension)} \hfill November 2026 \\
+\href{https://chromewebstore.google.com/detail/hfgolfdbiffdmnohlfcdfdfpdejfkmpm}{Chrome Web Store} \,|\, \href{https://github.com/y0-gesh/Wimble-Smart-Bookmark-Manager}{GitHub}
+\begin{itemize}[leftmargin=*, noitemsep]
+    \item Built and published a Manifest V3 Chrome extension (React, TypeScript, Tailwind CSS, Vite) that scans bookmarked pages and organizes them into categorized folders, running entirely in the browser.
+    \item Implemented a concurrent page-metadata scanner (parallel workers, request timeouts, 7-day cache) and a hybrid categorizer combining domain rules with weighted keyword scoring across 12 categories.
+    \item Added automatic bookmark-tree snapshots with one-click revert before every bulk change, duplicate and broken-link detection, and Netscape HTML/JSON import-export; tested with Vitest.
 \end{itemize}
 
 \section*{Education}
