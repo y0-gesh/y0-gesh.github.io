@@ -3,7 +3,7 @@ title: "CI/CD & Infrastructure Automation"
 description: "Automated GitHub Actions workflows, Terraform AWS infrastructure provisioning (ECS, VPC, API Gateway, WAF, DynamoDB), and OIDC authentication."
 date: "2025-11-20"
 tags: ["DevOps", "GitHub Actions", "AWS", "Terraform", "OIDC", "Docker"]
-coverImage: "/images/projects/cicd.jpg"
+coverImage: "/images/devops-journey.png"
 featured: true
 githubUrl: "https://github.com/y0-gesh/devops-cicd-journey"
 liveUrl: ""

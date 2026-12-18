@@ -3,7 +3,7 @@ title: "Node Editor Flow"
 description: "A workflow visualization node application built with React Flow and TypeScript."
 date: "2026-05-18"
 tags: ["React", "TypeScript", "React Flow", "Tailwind CSS"]
-coverImage: "/images/projects/node-flow.jpg"
+coverImage: "/images/node-flow.png"
 featured: false
 githubUrl: "https://github.com/y0-gesh/node-editor-flow"
 liveUrl: ""

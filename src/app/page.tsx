@@ -276,19 +276,9 @@ export default function HomePage() {
                 >
                   <div className="relative aspect-video w-full border-2 border-border-color mb-4 bg-muted flex items-center justify-center overflow-hidden">
                     <div className="absolute inset-0 bg-halftone"></div>
-                    {proj.slug === 'think-canvas' && (
-                      <img src="/images/think-canvas.png" alt={proj.title} className="absolute inset-0 w-full h-full object-cover" />
-                    )}
-                    {proj.slug === 'node-editor-flow' && (
-                      <img src="/images/node-flow.png" alt={proj.title} className="absolute inset-0 w-full h-full object-cover" />
-                    )}
-                    {proj.slug === 'cicd-infrastructure-automation' && (
-                      <img src="/images/devops-journey.png" alt={proj.title} className="absolute inset-0 w-full h-full object-cover" />
-                    )}
-                    {proj.slug === 'chrono-nutrition' && (
-                      <img src="/images/chrono-nutrition.png" alt={proj.title} className="absolute inset-0 w-full h-full object-cover" />
-                    )}
-                    {!['think-canvas', 'node-editor-flow', 'cicd-infrastructure-automation', 'chrono-nutrition'].includes(proj.slug) && (
+                    {proj.coverImage ? (
+                      <img src={proj.coverImage} alt={proj.title} className="absolute inset-0 w-full h-full object-cover" />
+                    ) : (
                       <span className="font-comic-title text-lg text-muted-foreground z-10 text-center px-2">
                         {proj.title}
                       </span>

@@ -109,6 +109,13 @@ export function parseMarkdownContent(rawMarkdown: string): { contentHtml: string
   };
 }
 
+// Returns the cover image path only if the file exists in /public, so cards
+// fall back to a text placeholder instead of rendering a broken image.
+function resolveCoverImage(coverImage: unknown): string {
+  if (typeof coverImage !== "string" || !coverImage.startsWith("/")) return "";
+  return fs.existsSync(path.join(process.cwd(), "public", coverImage)) ? coverImage : "";
+}
+
 // Helper to get files in directory safely
 function getMarkdownFiles(subfolder: string) {
   const dirPath = path.join(contentDirectory, subfolder);
@@ -134,7 +141,7 @@ export function getAllProjects(): ProjectData[] {
       description: data.description || "",
       date: data.date || "",
       tags: data.tags || [],
-      coverImage: data.coverImage || "/placeholder.jpg",
+      coverImage: resolveCoverImage(data.coverImage),
       featured: !!data.featured,
       githubUrl: data.githubUrl || "",
       liveUrl: data.liveUrl || "",
@@ -162,7 +169,7 @@ export function getProjectBySlug(slug: string): ProjectData | null {
       description: data.description || "",
       date: data.date || "",
       tags: data.tags || [],
-      coverImage: data.coverImage || "/placeholder.jpg",
+      coverImage: resolveCoverImage(data.coverImage),
       featured: !!data.featured,
       githubUrl: data.githubUrl || "",
       liveUrl: data.liveUrl || "",

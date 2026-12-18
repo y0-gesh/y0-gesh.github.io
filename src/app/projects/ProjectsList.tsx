@@ -104,19 +104,9 @@ export function ProjectsList({ initialProjects }: ProjectsListProps) {
               >
                 <div className="relative aspect-video w-full border-2 border-border-color mb-4 bg-muted flex items-center justify-center overflow-hidden">
                   <div className="absolute inset-0 bg-halftone"></div>
-                  {project.slug === 'think-canvas' && (
-                    <img src="/images/think-canvas.png" alt={project.title} className="absolute inset-0 w-full h-full object-cover" />
-                  )}
-                  {project.slug === 'node-editor-flow' && (
-                    <img src="/images/node-flow.png" alt={project.title} className="absolute inset-0 w-full h-full object-cover" />
-                  )}
-                  {project.slug === 'cicd-infrastructure-automation' && (
-                    <img src="/images/devops-journey.png" alt={project.title} className="absolute inset-0 w-full h-full object-cover" />
-                  )}
-                  {project.slug === 'chrono-nutrition' && (
-                    <img src="/images/chrono-nutrition.png" alt={project.title} className="absolute inset-0 w-full h-full object-cover" />
-                  )}
-                  {!['think-canvas', 'node-editor-flow', 'cicd-infrastructure-automation', 'chrono-nutrition'].includes(project.slug) && (
+                  {project.coverImage ? (
+                    <img src={project.coverImage} alt={project.title} className="absolute inset-0 w-full h-full object-cover" />
+                  ) : (
                     <span className="font-comic-title text-xl text-muted-foreground z-10">
                       {project.title}
                     </span>
