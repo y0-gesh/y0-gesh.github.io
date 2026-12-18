@@ -173,17 +173,10 @@ export default async function ProjectDetailPage({ params }: ProjectDetailPagePro
 
                   {/* Actions buttons */}
                   <div className="flex flex-col gap-3 mt-4 pt-4 border-t-2 border-border-color">
-                    <a href="/resume/yogesh.pdf" target="_blank" download="Yogesh_Tandan_Resume.pdf">
-                      <ComicButton variant="accent" size="sm" className="w-full gap-1.5">
-                        <svg className="w-3.5 h-3.5 fill-current stroke-current inline-block" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5">
-                          <path strokeLinecap="round" strokeLinejoin="round" d="M3 16.5v2.25A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75V16.5M16.5 12L12 16.5m0 0L7.5 12m4.5 4.5V3" />
-                        </svg> Download Resume PDF
-                      </ComicButton>
-                    </a>
                     {project.liveUrl && (
                       <a href={project.liveUrl} target="_blank" rel="noopener noreferrer">
                         <ComicButton variant="primary" size="sm" className="w-full">
-                          Live Deploy <ExternalLink size={14} className="inline-block ml-1 stroke-[3px]" />
+                          {project.liveUrl.includes("play.google.com") ? "Get on Play Store" : "Live Deploy"} <ExternalLink size={14} className="inline-block ml-1 stroke-[3px]" />
                         </ComicButton>
                       </a>
                     )}

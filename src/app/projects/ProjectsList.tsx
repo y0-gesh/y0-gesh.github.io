@@ -140,7 +140,7 @@ export function ProjectsList({ initialProjects }: ProjectsListProps) {
                     {project.liveUrl ? (
                       <a href={project.liveUrl} target="_blank" rel="noopener noreferrer" className="flex-1">
                         <ComicButton variant="accent" size="sm" className="w-full text-[11px] py-1.5 px-2 gap-1">
-                          Demo <ExternalLink size={12} className="stroke-[3px]" />
+                          {project.liveUrl.includes("play.google.com") ? "Play Store" : "Demo"} <ExternalLink size={12} className="stroke-[3px]" />
                         </ComicButton>
                       </a>
                     ) : null}

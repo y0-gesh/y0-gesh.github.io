@@ -310,7 +310,7 @@ export default function HomePage() {
                       {proj.liveUrl ? (
                         <a href={proj.liveUrl} target="_blank" rel="noopener noreferrer" className="flex-1">
                           <ComicButton variant="accent" size="sm" className="w-full text-[10px] py-1 px-1.5 gap-1">
-                            Demo <ExternalLink size={10} className="stroke-[3px]" />
+                            {proj.liveUrl.includes("play.google.com") ? "Play Store" : "Demo"} <ExternalLink size={10} className="stroke-[3px]" />
                           </ComicButton>
                         </a>
                       ) : null}
